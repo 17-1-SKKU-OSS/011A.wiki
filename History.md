@@ -12,7 +12,7 @@
 
 **2017-05-30** | Misspelling 목록 .fix 파일 생성
 
-**2017-06-01** | Issue 등록 [Translate Docs (#702)](https://github.com/caffe2/caffe2/issues/702)
+**2017-06-01** | Issue [Translate Docs (#702)](https://github.com/caffe2/caffe2/issues/702) 등록
 
 **2017-06-01** | Pull-Request [Fix a few typos and grammars in comment (#719)](https://github.com/caffe2/caffe2/pull/719) 등록
 
