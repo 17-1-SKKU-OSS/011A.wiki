@@ -39,4 +39,4 @@ Caffe2 is a new lightweight, modular, and scalable deep learning framework. It c
 
 - **SeoYeon Choi**
 
-   Translate the caffe2 Docs tutorial into Korean. Management Static Page and Wiki
+   Translate the caffe2 Docs tutorial into Korean. Management Static Page and Wiki.
