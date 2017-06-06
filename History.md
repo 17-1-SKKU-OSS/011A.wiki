@@ -15,3 +15,5 @@
 **2017-06-01** | Issue 등록 [Translate Docs (#702)](https://github.com/caffe2/caffe2/issues/702)
 
 **2017-06-01** | Pull-Request [Fix a few typos and grammars in comment (#719)](https://github.com/caffe2/caffe2/pull/719) 등록
+
+**2017-06-06** | 번역 1차 검수 시작
