@@ -187,4 +187,4 @@ Anaconda는 iPython notebook과 함께 설치되므로 matplotlib만 설치하�
 
 
 
-또는 `jupyter notebook`을 실행 해 브라우저에 로컬 jupyter서버(기본값은 http://localhost:8888)가 열리면, Caffe2 저장소로 이동하여 `caffe2/caffe2/python/tutorials` 디렉토리에서 찾을 수 있습니다. 이렇게 하면 쉘 스크립트처럼 대화형 기능이 시작됩니다. 이 스크립트에는 PYTHONPATH 환경 변수를 설정하는 추가 기능이 있습니다.
+또는 `jupyter notebook`을 실행 해 브라우저에 로컬 jupyter서버(기본값은 http://localhost:8888/)가 열리면, Caffe2 저장소로 이동하여 `caffe2/caffe2/python/tutorials` 디렉토리에서 찾을 수 있습니다. 이렇게 하면 쉘 스크립트처럼 대화형 기능이 시작됩니다. 이 스크립트에는 PYTHONPATH 환경 변수를 설정하는 추가 기능이 있습니다.
