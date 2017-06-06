@@ -133,24 +133,24 @@ Tutorials Installation
 
 MacOSx via Brew & pip
 
-brew install matplotlib
-pip install ipython notebook
-pip install scikit-image
+    brew install matplotlib
+    pip install ipython notebook
+    pip install scikit-image
 
 
 Anaconda
 Anaconda는 iPython notebook과 함께 설치되므로 matplotlib만 설치하시면 됩니다.
 
-conda install matplotlib
-conda install scikit-image
+    conda install matplotlib
+    conda install scikit-image
 
 
 
 pip
 
-pip install matplotlib
-pip install ipython notebook
-pip install scikit-image
+    pip install matplotlib
+    pip install ipython notebook
+    pip install scikit-image
 
 
 
