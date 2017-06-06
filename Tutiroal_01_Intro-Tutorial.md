@@ -35,17 +35,13 @@ Caffe2의 기본 객체는 net(network의 약자)입니다. Net은 연산자의 
   - a Sigmoid activation with a Softmax
   - a CrossEntropy loss
 
-net을 직접 작성하는 것은 매우 지루하므로, net을 만드는 데 도움을 주는 파이썬 클래스 model helpers를 사용하는 것이 좋습니다. 우리가 그것을 호출하고 "my first net"이라는 하나의 이름으로 전달하더라도 `ModelHelper`는 두 개의 상호 연결된 net을 만듭니다.
-
-1. 파라미터를 초기화 하는 net (ref. init_net)
-2. 실제로 작동에 쓰이는 net (ref. exec_net)
+net을 직접 작성하는 것은 매우 지루하므로, net을 만드는 데 도움을 주는 파이썬 클래스 model helpers를 사용하는 것이 좋습니다. 우리가 그것을 호출하고 "my first net"이라는 하나의 이름으로 전달하더라도 `ModelHelper`는 두 개의 상호 연결된 net을 만듭니다: 파라미터를 초기화 하는 net (ref. init_net), 실제로 작동에 쓰이는 net (ref. exec_net)
 
 
-
-    #input data 생성
+    # input data 생성
     data = np.random.rand(16, 100).astype(np.float32)
     
-    #정수 [0, 9]로 데이터에 라벨 생성
+    # 정수 [0, 9]로 데이터에 라벨 생성
     label = (np.random.rand(16) * 10).astype(np.int32)
     
     workspace.FeedBlob("data", data)
@@ -55,7 +51,7 @@ net을 직접 작성하는 것은 매우 지루하므로, net을 만드는 데 �
 임의로(randomly) 데이터와 레이블을 작성하고 workspace에 blob을 보냈습니다.
 
 
-    #model helper를 이용해 모델 만들기
+    # model helper를 이용해 모델 만들기
     m = model_helper.ModelHelper(name="my first net")
 
 
@@ -155,7 +151,7 @@ FC연산자의 weight과 bias blob의 random fill을 생성하는 두 연산자�
 한번 만들어두면 효율적으로 여러 번 실행시킬 수 있습니다.
 
 
-    #100 x 10 반복(iterations)을 실행
+    # 100 x 10 반복(iterations)을 실행
     for j in range(0, 100):
         data = np.random.rand(16, 100).astype(np.float32)
         label = (np.random.rand(16) * 10).astype(np.int32)
@@ -163,7 +159,7 @@ FC연산자의 weight과 bias blob의 random fill을 생성하는 두 연산자�
         workspace.FeedBlob("data", data)
         workspace.FeedBlob("label", label)
     
-        workspace.RunNet(m.name, 10)   #10번 실행
+        workspace.RunNet(m.name, 10)   # 10번 실행
 
 
 `RunNet()`에서 네트워크 이름을 참조하는 방법에 유의해주세요. net이 workspace안에 만들어졌기 때문에, 우리는 net정의를 다시 거칠 필요가 없습니다.
