@@ -458,7 +458,7 @@ X라고 불리는 blob을 만들고, GaussianFill을 이용해서 랜덤 데이�
     from IPython import display
     graph = net_drawer.GetPydotGraph(net, rankdir="LR")
     display.Image(graph.create_png(), width=800)
-```python
+```
 
 ![](https://caffe2.ai/static/images/tutorial-basics-net-graph.png)
 
