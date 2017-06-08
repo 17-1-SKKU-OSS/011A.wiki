@@ -488,9 +488,9 @@ X라고 불리는 blob을 만들고, GaussianFill을 이용해서 랜덤 데이�
     # blobs의 내용을 dump합시다.
     for name in workspace.Blobs():
         print("{}:\n{}".format(name, workspace.FetchBlob(name)))
-    ```
+```
 
-    ```python
+```python
     Current blobs in the workspace: []
     Blobs in the workspace after execution: ['W', 'X', 'Y', 'b']
     W:
@@ -507,7 +507,7 @@ X라고 불리는 blob을 만들고, GaussianFill을 이용해서 랜덤 데이�
      [ 1.35693741  1.14979863  0.85720366 -0.37135673  0.15705228]]
     b:
     [ 1.  1.  1.  1.  1.]
-    ```
+```
 
 자, 이번에는 두 번째 방법을 이용해 net을 생성하고 실행시켜봅시다. `ResetWorkspace()`를 사용하여 변수를 지우고, 전에 생성 해 둔 workspace의 net 객체인 `CreateNet(net_object)`를 이용해 net을 만듭니다. 이후 `RunNet(net_name)`에 이름을 전달하여 net을 실행합니다.
 
