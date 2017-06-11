@@ -141,7 +141,7 @@ FC연산자의 weight과 bias blob의 random fill을 생성하는 두 연산자�
     workspace.RunNetOnce(m.param_init_net)
 ```
 
-평소와 같이, 이것은 실제 실행을 위해 `param_init_net`의 protobuffer를 C++ runtime에 전달합니다.(평소와 같이, 이것은 실행을 위해 C++ runtime때 param_init_net의 protobuffer를 지나칩니다.) ((Note, as usual, this will actually pass the protobuffer of the param_init_net down to the C++ runtime for execution.))  ???? 어떤게 맞죠 ????
+참고로, 이것을 실행하기 위해서는 평소처럼 `param_init_net`의 protobuffer를 C++런타임에 전달합니다.
 
 
 다음으로, 실제 training Net을 만듭니다:
@@ -176,7 +176,7 @@ FC연산자의 weight과 bias blob의 random fill을 생성하는 두 연산자�
 
 ### 역방향 패스(Backward pass)
 
-이 net은 순방향 패스(forward pass)만을 포함하고 있으므로 아무것도 배울 수 없습니다. 역방향 패스(backward pass)는 순방향 패스의 각 연산자에 대한 그래디언트(gradient) 연산자를 생성해 만들어집니다. 
+이 net은 순방향 패스(forward pass)만을 포함하고 있으므로 아무것도 학습할 수 없습니다. 역방향 패스(backward pass)는 순방향 패스의 각 연산자에 대한 기울기(gradient) 연산자를 생성해 만들어집니다. 
 
 만약 이 예제를 해보길 원한다면, 다음의 예제를 통해 결과를 확인해보세요!
 
